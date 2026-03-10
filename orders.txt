@@ -1,0 +1,8 @@
+----- ordre -----
+Tid: 2026-03-10T09:54:59.216428800
+Kunde: Ole
+Telefon: 666
+Pepperoni - 75.0 kr.
+Total: 75.0 kr.
+-----------------
+
